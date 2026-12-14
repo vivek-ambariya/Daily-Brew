@@ -116,3 +116,11 @@ Instead of duplicating prompts or `/kb`, parameterize market rules in a single `
 1. **Razorpay Live Production Keys & Webhooks:** Switch test-mode checkout (`/api/payment/razorpay/order` + `/verify`) to live merchant keys, add Razorpay webhook handling, and move `PRODUCT_CATALOG` to SQLite.
 2. **PostgreSQL + Automated CI:** Migrate SQLite storage to PostgreSQL (`psycopg`), run automated Playwright `375px` + API tests in GitHub Actions, and add LLM-as-judge regression scoring for Part B.
 3. **Full-Text Search (`FTS5`):** Replace `LIKE '%q%'` in `list_orders` table filtering with a SQLite `FTS5` virtual table for instant partial-text filtering at 100k+ rows.
+
+---
+
+## License & Copyright
+
+© 2026 **Vivek Ambariya** — All Rights Reserved.
+
+This repository was built and published solely for technical internship evaluation. No open-source license is granted; unauthorized copying, redistribution, modification, or resubmission is prohibited without explicit written permission from the author.
