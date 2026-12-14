@@ -1,0 +1,3 @@
+- id: kb-017
+  topic: health-safety
+  text: Daily Brew Classic Cold Brew and Roasted Beans are vegan, gluten-free, and contain no added sugar or dairy. Hazelnut Cold Brew contains natural hazelnut extract.

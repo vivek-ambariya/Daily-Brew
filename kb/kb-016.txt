@@ -1,0 +1,3 @@
+- id: kb-016
+  topic: caffeine
+  text: Daily Brew currently does not sell decaf coffee. Our lowest-caffeine option is Daily Brew Instant Coffee at about 60 mg caffeine per cup.

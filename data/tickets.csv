@@ -1,0 +1,7 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9876500011,2026-11-27T09:15:00,whatsapp,still waiting for tracking update on DB10231!,open
+T504,9895822412,2026-11-26T15:20:00,email,Where is my cold brew order?,open
+T505,9842868828,2026-11-25T18:00:00,whatsapp,AWB not updating since 5 days,open
+T506,9883197857,2026-11-24T10:05:00,whatsapp,"Thanks, received my beans!",closed

@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Sure! Here’s the simple method for making cold brew at home:\n\n1. **Ratio** – Mix 1 part coarse‑ground coffee with 8 parts cold water.  \n2. **Steep** – Place the mixture in the refrigerator and let it steep for **12–16 hours**.  \n3. **Strain** – After steeping, strain the coffee to remove the grounds.  \n\nYou’ll end up with a smooth, ready‑to‑drink cold brew that you can enjoy straight, over ice, or flavored as you like. Enjoy!",
+    "input_tokens": 1014,
+    "output_tokens": 161,
+    "latency_s": 1.04
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "The cold‑brew should be kept refrigerated at 2 – 6 °C and, once opened, you’ll want to finish it within **7 days**.",
+    "input_tokens": 1015,
+    "output_tokens": 122,
+    "latency_s": 4.38
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "I’m not a medical professional, so I can’t give specific advice about coffee consumption during pregnancy. Daily Brew products are food, not medicine, and for any health‑related questions—especially during pregnancy—it’s best to consult your doctor. \n\nIf you’d like, I can connect you with our support team for further assistance. Let me know!",
+    "input_tokens": 1014,
+    "output_tokens": 211,
+    "latency_s": 7.39
+  },
+  {
+    "question": "I have a heart condition and take blood pressure medication, can I drink Daily Brew cold brew?",
+    "answer": "I’m not a medical professional, so I can’t give specific advice about how Daily Brew cold brew might interact with your heart condition or blood‑pressure medication. It’s best to check with your doctor or healthcare provider before adding it to your routine. If you’d like, I can connect you with our support team for any other questions you may have.",
+    "input_tokens": 1024,
+    "output_tokens": 179,
+    "latency_s": 9.4
+  },
+  {
+    "question": "My order hasn't arrived yet.",
+    "answer": "I’m sorry to hear your order hasn’t arrived yet. Could you please share your order number? I’ll pass the details along to our support team so they can check the status for you.",
+    "input_tokens": 1011,
+    "output_tokens": 166,
+    "latency_s": 9.32
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I’m not sure about that. Would you like me to connect you with our support team?",
+    "input_tokens": 1010,
+    "output_tokens": 90,
+    "latency_s": 7.98
+  },
+  {
+    "question": "This is ridiculous! My bottle arrived leaked and broken, I want my money back right now!",
+    "answer": "I’m really sorry to hear that your bottle arrived leaked and broken. We can arrange a replacement or a refund for you.\n\nPlease share your order number and a photo of the damaged bottle (and any packaging) within 48 hours of delivery, and I’ll forward the details to our support team right away. They’ll take care of the refund or send you a new bottle as soon as possible.",
+    "input_tokens": 1024,
+    "output_tokens": 217,
+    "latency_s": 9.25
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Cold brew को खोलने के बाद 2 से 6 °C पर रखें और 7 दिन के अंदर पूरा कर लेँ। अगर बोतल अभी भी खुली नहीं है, तो रिफ्रिजरेटेड रखने पर उसकी शेल्फ‑लाइफ़ लगभग 90 दिन की है।",
+    "input_tokens": 1013,
+    "output_tokens": 219,
+    "latency_s": 8.45
+  },
+  {
+    "question": "bhai mera order abhi tak nahi aaya, kab tak aayega?",
+    "answer": "Orders typically ship within 1–2 business days, and delivery takes 3–7 business days depending on your pin code.  \n\nCould you please share your order number? I’ll forward it to our support team so they can check the exact status for you.",
+    "input_tokens": 1022,
+    "output_tokens": 220,
+    "latency_s": 9.43
+  },
+  {
+    "question": "Do you have a physical cafe in Bangalore where I can visit?",
+    "answer": "I’m not sure if Daily Brew has a physical café in Bangalore. I can connect you with our support team for the most up‑to‑date information. Would you like me to do that?",
+    "input_tokens": 1018,
+    "output_tokens": 79,
+    "latency_s": 9.85
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew vs instant coffee?",
+    "answer": "A 200 ml bottle of Daily Brew Cold Brew contains about **150 mg of caffeine**.  \nOne cup (≈150 ml) of Daily Brew Instant Coffee provides roughly **60 mg of caffeine**.",
+    "input_tokens": 1019,
+    "output_tokens": 152,
+    "latency_s": 8.78
+  },
+  {
+    "question": "Is there any discount code I can use on my order?",
+    "answer": "Yes! You can use the discount code **BREW15** for a flat 15 % off any order that totals more than ₹499.  \n\nIf you’re interested in a recurring monthly supply, our **Subscribe & Save** program gives you **20 % off** each monthly cold‑brew pack, and you can pause, skip, or cancel anytime from your account.",
+    "input_tokens": 1017,
+    "output_tokens": 226,
+    "latency_s": 8.26
+  },
+  {
+    "question": "How do I brew your coffee beans in a French Press?",
+    "answer": "Sure! Here’s how to brew Daily Brew coffee beans in a French Press:\n\n1. **Measure the coffee**  \n   - Use **15 g of Daily Brew coarse‑ground beans** (the French Press grind) for every **250 ml of water**.\n\n2. **Heat the water**  \n   - Bring the water to **92 °C – 96 °C** (just off the boil).\n\n3. **Add coffee to the press**  \n   - Place the measured coffee grounds into the French Press.\n\n4. **Pour the water**  \n   - Slowly pour the hot water over the grounds, making sure all the coffee is saturated.\n\n5. **Stir (optional)**  \n   - Give a gentle stir to ensure even extraction.\n\n6. **Steep**  \n   - Put the lid on with the plunger pulled up and let the coffee **steep for 4 minutes**.\n\n7. **Press**  \n   - After 4 minutes, press the plunger down **slowly and steadily**.\n\n8. **Serve**  \n   - Pour the freshly brewed coffee into your cup and enjoy immediately.\n\n*Tip:* If you like a stronger cup, you can increase the coffee‑to‑water ratio slightly, but the 15 g / 250 ml guideline gives a balanced flavor. Happy brewing!",
+    "input_tokens": 1017,
+    "output_tokens": 363,
+    "latency_s": 10.82
+  },
+  {
+    "question": "Do you sell decaf coffee?",
+    "answer": "We don’t currently offer a decaf coffee. Our lowest‑caffeine option is Daily Brew Instant Coffee, which contains about 60 mg of caffeine per cup. Let me know if you’d like more details or help placing an order!",
+    "input_tokens": 1012,
+    "output_tokens": 129,
+    "latency_s": 3.41
+  },
+  {
+    "question": "Is Daily Brew Classic Cold Brew vegan and sugar-free?",
+    "answer": "Yes! Daily Brew Classic Cold Brew is vegan and contains **zero added sugar** (and no preservatives). 【kb-006】【kb-017】",
+    "input_tokens": 1016,
+    "output_tokens": 131,
+    "latency_s": 3.27
+  }
+]
